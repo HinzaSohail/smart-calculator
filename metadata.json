@@ -1,0 +1,6 @@
+{
+  "name": "Smart Calculator",
+  "description": "A modern, responsive multi-mode calculator suite featuring Basic & Scientific calculation, GPA, Percentage, EMI, Unit Conversion, and persistent Calculation History.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
